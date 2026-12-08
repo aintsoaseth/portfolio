@@ -15,9 +15,9 @@ const StatsCard: React.FC<StatsCardProps> = ({ stats }) => {
     const { t } = useTranslation();
 
     const defaultStats: StatItem[] = [
-        { value: '03', label: t("yearsExperience") },
-        { value: '12', label: t("projectsCompleted") },
-        { value: '02', label: t("projectsDelivered") },
+        { value: '02', label: t("yearsExperience") },
+        { value: '24', label: t("projectsCompleted") },
+        { value: '09', label: t("projectsDelivered") },
     ];
 
     const displayStats = stats || defaultStats;
