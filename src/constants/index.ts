@@ -9,7 +9,7 @@ export const NAVIGATION = [
 export const PROJECTS = [
     {
         title: "ClearMind Academy — Plateforme E-Learning",
-        image: "aca_tiwb7b",
+        image: "aca_rijrcv",
         content: "Plateforme d'apprentissage en ligne (LMS) conçue pour les étudiants de ClearMind Academy. Elle permet de parcourir le catalogue de formations, suivre les cours vidéo et les leçons structurées par modules, passer des évaluations et suivre sa progression personnelle depuis un espace étudiant sécurisé, déployé sur Firebase App Hosting.",
         stack: ["Next.js", "TypeScript", "Tailwindcss", "TanStack Query", "NextAuth", "Zod", "App hosting", "Firebase"],
         client: "Clearmind Analytics",
